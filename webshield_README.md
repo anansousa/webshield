@@ -78,7 +78,7 @@ WebShield - HTTP Security Header Analyzer
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/anasousa/webshield.git
+git clone https://github.com/anansousa/webshield.git
 cd webshield
 ```
 
