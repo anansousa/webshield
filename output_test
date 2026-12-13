@@ -1,0 +1,17 @@
+collected 13 items                                                                                                                                                                               
+
+test_webshield.py::TestGetGrade::test_all_headers_present_gets_A PASSED                                                                                                                    [  7%]
+test_webshield.py::TestGetGrade::test_half_headers_gets_C PASSED                                                                                                                           [ 15%]
+test_webshield.py::TestGetGrade::test_most_headers_gets_B PASSED                                                                                                                           [ 23%]
+test_webshield.py::TestGetGrade::test_no_headers_present_gets_F PASSED                                                                                                                     [ 30%]
+test_webshield.py::TestGetGrade::test_one_header_gets_F PASSED                                                                                                                             [ 38%]
+test_webshield.py::TestGetGradeColor::test_A_is_green PASSED                                                                                                                               [ 46%]
+test_webshield.py::TestGetGradeColor::test_B_is_cyan PASSED                                                                                                                                [ 53%]
+test_webshield.py::TestGetGradeColor::test_C_is_yellow PASSED                                                                                                                              [ 61%]
+test_webshield.py::TestGetGradeColor::test_F_is_red PASSED                                                                                                                                 [ 69%]
+test_webshield.py::TestErrorResult::test_error_result_grade_is_F PASSED                                                                                                                    [ 76%]
+test_webshield.py::TestErrorResult::test_error_result_has_correct_url PASSED                                                                                                               [ 84%]
+test_webshield.py::TestErrorResult::test_error_result_headers_are_ERROR PASSED                                                                                                             [ 92%]
+test_webshield.py::TestErrorResult::test_error_result_headers_present_is_zero PASSED                                                                                                       [100%]
+
+======================================================================================= 13 passed in 0.60s =======================================================================================
