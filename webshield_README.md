@@ -160,7 +160,7 @@ Unlike many security tools, WebShield requires no API key, no account, and no pa
 
 **Ana Sousa**
 Platform Support Analyst
-[LinkedIn](https://www.linkedin.com/in/anasousa) · [GitHub](https://github.com/anansousa)
+[LinkedIn]([https://www.linkedin.com/in/anasousa-/]) · [GitHub](https://github.com/anansousa)
 
 ---
 
