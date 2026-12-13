@@ -1,12 +1,12 @@
 # WebShield
 
-A Python CLI tool that audits websites for missing HTTP security headers — automating what a security engineer would check manually before flagging a site as vulnerable.
+A Python CLI tool that audits websites for missing HTTP security headers.
 
 ---
 
 ## Problem It Solves
 
-Security teams need to verify that web properties are configured securely — but checking headers manually in a browser, one site at a time, doesn't scale. WebShield takes a list of URLs, audits each one against 6 industry-standard security headers, grades the results, and exports a report in seconds.
+Security teams need to verify that web properties are configured securely, but checking headers manually in a browser, one site at a time, doesn't scale. WebShield takes a list of URLs, audits each one against 6 industry-standard security headers, grades the results, and exports a report in seconds.
 
 ---
 
@@ -146,12 +146,6 @@ Unlike many security tools, WebShield requires no API key, no account, and no pa
 
 ---
 
-## Background
-
-I built this as a weekend project to deepen my Python skills and explore web security engineering. I work in platform support at The Trade Desk, where I deal with advertiser and publisher domains regularly — automating security audits across a list of domains is a real use case in that environment. This tool gave me hands-on experience with HTTP, security headers, automated testing, and Python project structure.
-
----
-
 ## What's Next
 
 - [ ] Accept URLs from a `.txt` file as CLI input
@@ -165,8 +159,8 @@ I built this as a weekend project to deepen my Python skills and explore web sec
 ## Author
 
 **Ana Sousa**
-Platform Support Analyst @ The Trade Desk
-[LinkedIn](https://www.linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/YOUR_USERNAME)
+Platform Support Analyst
+[LinkedIn](https://www.linkedin.com/in/anasousa) · [GitHub](https://github.com/anansousa)
 
 ---
 
